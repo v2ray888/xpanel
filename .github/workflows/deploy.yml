@@ -58,8 +58,8 @@ jobs:
 
       - name: Apply database schema
         run: |
-          wrangler d1 execute xpanel-db --file=./database/schema.sql --remote
-          wrangler d1 execute xpanel-db --file=./database/seed.sql --remote
+          wrangler d1 execute xpanel-db-new --file=./database/schema.sql --remote
+          wrangler d1 execute xpanel-db-new --file=./database/seed.sql --remote
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           WRANGLER_SEND_METRICS: false
